@@ -75,7 +75,6 @@ target_link_libraries(kapman
     KF6::IconThemes
     Qt6::Svg
     Qt6::SvgWidgets
-    Qt6::Xml
 )
 
 install(TARGETS kapman ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
