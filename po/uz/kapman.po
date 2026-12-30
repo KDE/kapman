@@ -143,7 +143,7 @@ msgstr "Bosqiç:"
 #: kapmanmainwindow.cpp:239
 #, kde-format
 msgid "Are you sure you want to quit Kapman?"
-msgstr "Haqiqatan ham Kapmanʼdan çiqmoqçimisiz?"
+msgstr "Haqiqatan ham Kapmandan çiqmoqçimisiz?"
 
 #: kapmanmainwindow.cpp:240
 #, kde-format
